@@ -78,6 +78,19 @@ a {
   color: inherit;
 }
 
+a:hover {
+  background: linear-gradient(
+    90deg,
+    var(--brand-color-primary) 0%,
+    var(--brand-color-secondary) 100%
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+}
+
 ul[role="list"] { /*defino como lista, mesmo se eu tirar no css, o padding e margin 0 podem fazer a lista não ser reconhecida como lista em alguns navegadores*/
   list-style: none;
 }
