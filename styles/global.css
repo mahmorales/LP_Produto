@@ -95,7 +95,12 @@ ul[role="list"] { /*defino como lista, mesmo se eu tirar no css, o padding e mar
   list-style: none;
 }
 
-@media (width >= 80em) { /*1280px de largura*/
+img {
+  max-width: 100%;
+  display: inline-block;
+}
+
+@media (min-width: 80em) { /*1280px de largura*/
   :root {
     --fs-lg: 2rem; /*32 --- 16x2*/
     --fs-xl: 3rem; /*48*/
